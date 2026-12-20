@@ -18,7 +18,7 @@ Clone the repo and run the installer as root:
 
 ```bash
 git clone https://github.com/tgamerz346official-creator/TGAMERZ-VPS-BOT.git
-cd Svm-v9bot
+cd TGAMERZ-VPS-BOT
 chmod +x install.sh
 sudo ./install.sh
 ```
