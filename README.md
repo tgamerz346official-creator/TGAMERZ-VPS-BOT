@@ -1,4 +1,4 @@
-# Svm Vps V9 Bot — LXC Edition
+# Svm Vps V1 Bot — LXC Edition
 
 Made by **Tgamerz**
 Repo: https://github.com/tgamerz346official-creator/TGAMERZ-VPS-BOT.git
