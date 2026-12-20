@@ -1,7 +1,7 @@
 # Svm Vps V9 Bot — LXC Edition
 
 Made by **Tgamerz**
-Repo: 
+Repo: https://github.com/tgamerz346official-creator/TGAMERZ-VPS-BOT.git
 
 Fully automated Discord bot for managing LXC/LXD-based VPS containers — creation, resizing, suspension, port forwarding, multi-node support, and admin controls, all from Discord.
 
@@ -17,7 +17,7 @@ Fully automated Discord bot for managing LXC/LXD-based VPS containers — creati
 Clone the repo and run the installer as root:
 
 ```bash
-git clone 
+git clone https://github.com/tgamerz346official-creator/TGAMERZ-VPS-BOT.git
 cd Svm-v9bot
 chmod +x install.sh
 sudo ./install.sh
