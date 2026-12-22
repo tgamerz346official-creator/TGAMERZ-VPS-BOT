@@ -25,7 +25,7 @@ Upload this folder to your own GitHub repository, then run:
 
 ```bash
 apt update && apt install git -y
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/tgamerz346official-creator/TGAMERZ-VPS-BOT.git
 cd TGamerz-VPS-Deploy-2.0
 chmod +x install.sh
 ./install.sh
